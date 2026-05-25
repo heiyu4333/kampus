@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - FISIP UNIGO</title>
+    <link rel="stylesheet" href="assets/css/admin.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="admin-container">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>Admin Panel</h2>
+            </div>
+            <ul class="sidebar-menu">
+                <li><a href="#" class="active" data-target="dashboard"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+                <li><a href="#" data-target="umum"><i class="fas fa-cogs"></i> Pengaturan Umum</a></li>
+                <li><a href="#" data-target="hero"><i class="fas fa-image"></i> Hero Section</a></li>
+                <li><a href="#" data-target="tentang"><i class="fas fa-info-circle"></i> Tentang Kami</a></li>
+                <li><a href="#" data-target="visi"><i class="fas fa-bullseye"></i> Visi & Misi</a></li>
+                <li><a href="index.html" class="back-btn"><i class="fas fa-arrow-left"></i> Kembali ke Web</a></li>
+            </ul>
+        </aside>
+        
+        <main class="main-content">
+            <header class="top-header">
+                <h1 id="page-title">Dashboard</h1>
+                <div class="user-info">
+                    <span>Admin FISIP</span>
+                    <img src="https://via.placeholder.com/40" alt="Admin">
+                </div>
+            </header>
+
+            <div class="content-wrapper">
+                <!-- Dashboard -->
+                <section id="dashboard" class="content-section active">
+                    <div class="welcome-card">
+                        <h2>Selamat Datang di Admin Panel</h2>
+                        <p>Gunakan menu di sebelah kiri untuk mengubah konten website FISIP UNIGO.</p>
+                    </div>
+                </section>
+
+                <!-- Pengaturan Umum -->
+                <section id="umum" class="content-section">
+                    <h2>Pengaturan Umum</h2>
+                    <form id="form-umum">
+                        <div class="form-group">
+                            <label>Judul Website</label>
+                            <input type="text" id="input-site-title" class="form-control">
+                        </div>
+                        <div class="form-group">
+                            <label>Logo URL</label>
+                            <input type="text" id="input-logo-img" class="form-control">
+                        </div>
+                        <button type="submit" class="btn btn-primary">Simpan Perubahan</button>
+                    </form>
+                </section>
+
+                <!-- Hero Section -->
+                <section id="hero" class="content-section">
+                    <h2>Hero Section</h2>
+                    <form id="form-hero">
+                        <div class="form-group">
+                            <label>Judul Utama (Hero)</label>
+                            <input type="text" id="input-hero-title" class="form-control">
+                        </div>
+                        <div class="form-group">
+                            <label>Sub Judul (Hero)</label>
+                            <textarea id="input-hero-subtitle" class="form-control" rows="3"></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label>Gambar Latar Belakang (URL)</label>
+                            <input type="text" id="input-hero-bg" class="form-control">
+                        </div>
+                        <button type="submit" class="btn btn-primary">Simpan Perubahan</button>
+                    </form>
+                </section>
+
+                <!-- Tentang Kami -->
+                <section id="tentang" class="content-section">
+                    <h2>Tentang Kami</h2>
+                    <form id="form-tentang">
+                        <div class="form-group">
+                            <label>Teks Tentang Kami (Gunakan HTML untuk paragraf)</label>
+                            <textarea id="input-tentang-text" class="form-control" rows="6"></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label>Gambar Tentang Kami (URL)</label>
+                            <input type="text" id="input-tentang-img" class="form-control">
+                        </div>
+                        <button type="submit" class="btn btn-primary">Simpan Perubahan</button>
+                    </form>
+                </section>
+
+                <!-- Visi Misi -->
+                <section id="visi" class="content-section">
+                    <h2>Visi, Misi & PMB</h2>
+                    <form id="form-visi">
+                        <div class="form-group">
+                            <label>Teks Visi</label>
+                            <textarea id="input-visi-text" class="form-control" rows="4"></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label>Teks Info PMB</label>
+                            <input type="text" id="input-pmb-title" class="form-control">
+                        </div>
+                        <button type="submit" class="btn btn-primary">Simpan Perubahan</button>
+                    </form>
+                </section>
+            </div>
+            
+            <!-- Toast Notification -->
+            <div id="toast" class="toast">Perubahan berhasil disimpan!</div>
+        </main>
+    </div>
+
+    <script src="assets/js/admin.js"></script>
+</body>
+</html>
